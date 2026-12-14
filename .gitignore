@@ -3,5 +3,6 @@ _site/
 .venv/
 __pycache__/
 
-# Keep GPS-tagged phone originals local.
+# Keep phone originals local.
 **/PXL_*.jpg
+**/PXL_*.mp4

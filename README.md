@@ -1,6 +1,6 @@
 # Cape’s Kitchen
 
-[Browse recipes](https://tcapelle.github.io/recipes/) · [Ver recetas](https://tcapelle.github.io/recipes/es/) · [Ginger Beer source](ginger-beer/recipe.md)
+[Browse recipes](https://tcapelle.github.io/recipes/) · [Ver recetas](https://tcapelle.github.io/recipes/es/)
 
 **One folder, one recipe.** Add `apple-tart/recipe.md` at the root of this repo and push to `main`. GitHub Pages publishes it at `/recipes/apple-tart/`. The site builds its own index, so the Recipes tab on the main Quarto site stays as it is.
 
@@ -128,7 +128,9 @@ Follow [Publish recipes](https://github.com/tcapelle/recipes/actions/workflows/p
 
 ## Start from photos with Codex
 
-To repeat the Ginger Beer workflow, attach your photos or provide their local folder. Replace the bracketed details and paste this prompt into Codex.
+To repeat the [Ginger Beer](ginger-beer/recipe.md) workflow, attach your photos or provide their local folder. Replace the bracketed details and paste this prompt into Codex.
+
+For a video like [Kimchi Fried Rice](kimchi-fried-rice/recipe.md), provide the local video path instead. Ask Codex to select one clear frame per cooking stage, check the audio for measurements and keep the original video local.
 
 ```text
 Create a recipe for [dish] in [folder-name]/ using the photos in [location]

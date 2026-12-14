@@ -240,6 +240,10 @@ figcaption { margin-top: 14px; font-size: .95rem; }
 .note p + p { margin-top: 14px; }
 .note { scroll-margin-top: 40px; }
 .note:nth-child(3) { border-radius: 15px; background: #f4efdf; padding: 27px; }
+@media (min-width: 761px) {
+  /* With a single note, keep it under the ingredients beside the method. */
+  #recipe:has(> .note:nth-child(3):last-child) .method { grid-area: 1 / 2 / span 2; }
+}
 
 .index-title { margin-top: 56px; }
 .collection { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 55px; margin: 44px auto; }
