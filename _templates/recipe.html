@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block main %}
+  {% set folder = root ~ recipe.slug ~ "/" %}
+  <article>
+    <header class="hero">
+      <div class="intro">
+        {% if recipe.categories %}
+        <p class="category">{{ recipe.categories | join('  ·  ') }}</p>
+        {% endif %}
+        <h1>{{ recipe.title }}</h1>
+        <p class="description">{{ recipe.description }}</p>
+        <dl>
+          {% for label, value in recipe.facts.items() %}
+          <div>
+            <dt>{{ icon(label) }}{{ label }}</dt>
+            <dd>{{ value }}</dd>
+          </div>
+          {% endfor %}
+        </dl>
+        <div class="actions">
+          <a class="button primary" href="#recipe">{{ tr('Jump to recipe') }} {{ icon("down") }}</a>
+          <button class="button" type="button" id="print" hidden>{{ icon("print") }} {{ tr('Print') }}</button>
+        </div>
+      </div>
+      {% if recipe.cover %}
+      <img class="cover" src="{{ folder }}{{ recipe.cover }}" alt="" fetchpriority="high">
+      {% endif %}
+    </header>
+    {% if recipe.photos %}
+    <div class="photos" role="group" aria-label="{{ tr('Recipe photos') }}">
+      {% for photo in recipe.photos %}
+      <a href="{{ folder }}{{ photo.src }}"><img src="{{ folder }}{{ photo.src }}" alt="{{ photo.alt }}"></a>
+      {% endfor %}
+    </div>
+    <dialog aria-label="{{ tr('Recipe photos') }}">
+      <button class="close" type="button" aria-label="{{ tr('Close photos') }}" autofocus>{{ icon("close") }}</button>
+      <figure>
+        <img alt="">
+        <figcaption aria-live="polite"></figcaption>
+      </figure>
+      {% if recipe.photos|length > 1 %}
+      <button class="prev" type="button" aria-label="{{ tr('Previous photo') }}">{{ icon("previous") }}</button>
+      <button class="next" type="button" aria-label="{{ tr('Next photo') }}">{{ icon("next") }}</button>
+      {% endif %}
+    </dialog>
+    {% endif %}
+    <div id="recipe">
+      <section class="ingredients">
+        <h2>{{ tr('Ingredients') }}</h2>
+        {{ recipe.ingredients | safe }}
+      </section>
+      <section class="method">
+        <h2>{{ tr('Method') }}</h2>
+        {{ recipe.method | safe }}
+      </section>
+      {% for heading, content in recipe.notes.items() %}
+      <section class="note" id="{{ heading | lower | replace(' ', '-') }}">
+        <h2>{{ heading }}</h2>
+        {{ content | safe }}
+      </section>
+      {% endfor %}
+    </div>
+  </article>
+  <script src="{{ root }}assets/recipe.js" defer></script>
+{% endblock %}

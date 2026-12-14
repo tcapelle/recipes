@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+  <h1 class="index-title">{{ tr("Recipes") }}</h1>
+  <div class="collection">
+    {% for item in recipes %}
+    <a href="{{ item.slug }}/">
+      {% if item.cover %}
+      <img class="cover" src="{{ root }}{{ item.slug }}/{{ item.cover }}" alt="">
+      {% elif item.photos %}
+      <img class="cover thumbnail" src="{{ root }}{{ item.slug }}/{{ item.photos[0].src }}" alt="">
+      {% else %}
+      <div class="cover placeholder"><img src="{{ root }}assets/pot.svg" width="72" alt=""></div>
+      {% endif %}
+      <p class="category">{{ item.categories | join('  ·  ') }}</p>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.description }}</p>
+    </a>
+    {% endfor %}
+  </div>
+{% endblock %}

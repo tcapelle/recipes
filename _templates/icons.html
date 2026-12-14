@@ -1,0 +1,17 @@
+{% macro icon(name) -%}
+<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  {% if name == 'github' %}
+  <path fill="currentColor" stroke="none" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.79-.25.79-.56v-2.15c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a10.94 10.94 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.62 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.44-2.71 5.41-5.29 5.7.42.36.79 1.07.79 2.15v3.15c0 .31.21.67.8.56A11.55 11.55 0 0 0 12 .7Z"/>
+  {% elif name == 'down' %}<path d="M12 3.5v17m-7-7 7 7 7-7"/>
+  {% elif name == 'up' %}<path d="M12 20.5v-17m-7 7 7-7 7 7"/>
+  {% elif name == 'print' %}<path d="M6 9V3h12v6M6 17H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 14h12v7H6zM18 11.6h.25"/>
+  {% elif name in ['Ready in', 'Lista en'] %}<path d="M5 2h14M5 22h14M6 2v3c0 3 3 5.5 6 7 3-1.5 6-4 6-7V2M6 22v-3c0-3 3-5.5 6-7 3 1.5 6 4 6 7v3M7 7h10M7 18h10"/>
+  {% elif name in ['Makes', 'Serves', 'Cantidad'] %}<path d="M2 18h20m-17 3h14M3 15a9 9 0 0 1 18 0H3zM12 6V3m-1.5 0h3"/>
+  {% elif name == 'previous' %}<path d="m15 5-7 7 7 7"/>
+  {% elif name == 'next' %}<path d="m9 5 7 7-7 7"/>
+  {% elif name == 'close' %}<path d="m5 5 14 14m0-14L5 19"/>
+  {% elif name == 'external' %}<path d="M6 18 18 6M6 6h12v12"/>
+  {% else %}<circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/>
+  {% endif %}
+</svg>
+{%- endmacro %}

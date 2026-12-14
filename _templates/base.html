@@ -1,0 +1,56 @@
+{% from "icons.html" import icon %}
+{% set site = "https://tcapelle.github.io/" %}
+{% set repo = "https://github.com/tcapelle/recipes" %}
+{% set canonical = recipe.slug ~ "/" if recipe is defined else "" %}
+{% set alternate = "es" if lang == "en" else "en" %}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ recipe.title if recipe is defined else tr("Recipes") }} · Cape’s Kitchen</title>
+  <meta name="description" content="{{ recipe.description if recipe is defined else tr('Recipes from Thomas Capelle’s kitchen.') }}">
+  <link rel="canonical" href="{{ site }}recipes/{{ prefix }}{{ canonical }}">
+  {% if bilingual %}
+  <link rel="alternate" hreflang="en" href="{{ site }}recipes/{{ canonical }}">
+  <link rel="alternate" hreflang="es" href="{{ site }}recipes/es/{{ canonical }}">
+  {% endif %}
+  {% if recipe is defined and recipe.cover %}
+  <meta property="og:image" content="{{ site }}recipes/{{ recipe.slug }}/{{ recipe.cover }}">
+  {% endif %}
+  <link rel="icon" href="{{ root }}assets/pot.svg" type="image/svg+xml">
+  <link rel="preload" href="{{ root }}assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="{{ root }}{{ prefix }}"><img src="{{ root }}assets/pot.svg" width="39" height="39" alt="">Cape’s Kitchen</a>
+      <nav aria-label="{{ tr('Main') }}">
+        <a href="{{ site }}about.html">{{ tr("About") }}</a>
+        <a href="{{ site }}">Blog</a>
+        <a href="{{ site }}talks.html">{{ tr("Talks") }}</a>
+        <a href="{{ root }}{{ prefix }}" aria-current="true">{{ tr("Recipes") }}</a>
+        <a class="github" href="{{ repo }}" aria-label="{{ tr('Recipe repository on GitHub') }}">{{ icon("github") }}</a>
+      </nav>
+      {% if bilingual %}
+      <a class="language" href="{{ root }}{{ 'es/' if alternate == 'es' else '' }}{{ page }}"
+         lang="{{ alternate }}" hreflang="{{ alternate }}" aria-label="{{ 'Español' if alternate == 'es' else 'English' }}">
+        <img src="{{ root }}assets/flags/{{ 'es' if alternate == 'es' else 'gb' }}.svg" width="20" height="15" alt="">
+        {{ 'Español' if alternate == 'es' else 'English' }}
+      </a>
+      {% endif %}
+    </div>
+  </header>
+  <main class="wrap">
+    {% block main %}{% endblock %}
+  </main>
+  <footer class="wrap">
+    <a href="{{ site }}about.html">Thomas Capelle {{ icon("external") }}</a>
+    {% if recipe is defined %}
+    <a href="{{ repo }}/blob/main/{{ recipe.slug }}/{{ recipe.source }}">{{ tr("View Markdown") }} {{ icon("external") }}</a>
+    {% endif %}
+    <a href="#top">{{ tr("Back to top") }} {{ icon("up") }}</a>
+  </footer>
+</body>
+</html>
