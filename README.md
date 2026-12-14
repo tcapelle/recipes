@@ -1,12 +1,42 @@
 # Cape’s Kitchen
 
-[Recipes](https://tcapelle.github.io/recipes/) · [Recetas](https://tcapelle.github.io/recipes/es/)
+[Browse recipes](https://tcapelle.github.io/recipes/) · [Ver recetas](https://tcapelle.github.io/recipes/es/) · [Ginger Beer source](ginger-beer/recipe.md)
 
-Each recipe lives in a folder named after its URL. The [ginger beer recipe](ginger-beer/recipe.md) and its [Spanish version](ginger-beer/recipe.es.md) share the same [photos](ginger-beer/images/).
+**One folder, one recipe.** Add `apple-tart/recipe.md` at the root of this repo and push to `main`. GitHub Pages publishes it at `/recipes/apple-tart/`. The site builds its own index, so the Recipes tab on the main Quarto site stays as it is.
 
-## Add a recipe
+## A recipe for adding a recipe
 
-Create a folder such as `apple-tart/`. Use lowercase letters, digits and hyphens. Put the English recipe in `recipe.md` and any pictures in `images/`. Here's a small example.
+Start with the [reusable Codex prompt](#start-from-photos-with-codex) or write the Markdown yourself using the example below.
+
+### 1. Pick a folder name
+
+Use lowercase letters and digits, with single hyphens between words. The folder name becomes part of the URL. The site reserves `es` and `assets`.
+
+```text
+apple-tart/
+├── recipe.md           # Required English recipe
+├── recipe.es.md        # Optional Spanish translation
+└── images/             # Optional, shared by both languages
+    ├── cover.webp
+    └── 01-apples.webp
+```
+
+On GitHub, use **Add file → Create new file** and enter `apple-tart/recipe.md` as the filename. To work locally, run `mkdir apple-tart` from the repository root and create the file in your editor.
+
+<details>
+<summary>First time working locally?</summary>
+
+```sh
+git clone https://github.com/tcapelle/recipes.git
+cd recipes
+mkdir apple-tart
+```
+
+</details>
+
+### 2. Write the recipe
+
+Copy this into `apple-tart/recipe.md`. It works as written, even without photos.
 
 ```markdown
 ---
@@ -28,26 +58,96 @@ A crisp puff pastry tart with thin slices of apple.
 
 ## Method
 
-1. **Prepare the pastry.** Unroll the pastry onto a lined tray and prick it with a fork.
-2. **Add the apples.** Arrange the slices in overlapping rows and bake at 200 °C for 30 minutes, until golden.
+1. **Prepare the pastry.** Heat the oven to 200 °C. Unroll the pastry onto a lined tray and prick it with a fork.
+2. **Add the apples.** Arrange the slices in overlapping rows and bake for 30 minutes, until golden.
 ```
 
-- The YAML header is optional. Add `cover: images/cover.webp` there for a cover illustration or photo.
-- Use `## Ingredients` for the checklist and `## Method` for numbered steps. Extra sections such as `## Variations` appear below them.
-- To make a gallery, add `## Photos` and one Markdown image per line, such as `![Sliced apples on the pastry.](images/apples.webp)`. The description doubles as a caption. Strip location metadata before committing photos.
-- To add Spanish, put `recipe.es.md` beside `recipe.md`. Translate the text and fact labels, using `## Ingredientes`, `## Preparación` and `## Fotos`. The flag in the header links the two versions.
+Keep the `# Title`, a short plain-text description and the exact headings `## Ingredients` and `## Method`. Bullets become a checklist and numbered steps become the method. The YAML between the `---` lines is optional. Add extra sections such as `## Variations` or `## Kitchen notes` after the method.
 
-Push to `main` to publish on GitHub Pages. With one recipe, the home page shows it in full. Adding a second folder creates an index automatically. Existing recipe links stay the same. The Spanish index lists available translations.
+### 3. Add a cover and step photos (optional)
 
-## Preview locally
+Save web-ready copies directly in `apple-tart/images/`. Use lowercase extensions `.webp`, `.jpg`, `.jpeg` or `.png`. Keep camera originals outside the repo. **Every committed file is public**, even when the site doesn’t display it.
 
-With [uv](https://docs.astral.sh/uv/) installed, run the following from the repository root.
+For example, with `cwebp` installed, make a metadata-free copy of a landscape photo.
+
+```sh
+mkdir -p apple-tart/images
+cwebp -q 81 -resize 1440 0 -metadata none ~/Pictures/apples.jpg -o apple-tart/images/01-apples.webp
+```
+
+For a cover, add `cover: images/cover.webp` alongside `categories:` in the YAML header once the file exists. For a gallery, append the following section. Put the pictures in cooking order with one image per line. The text in brackets becomes the caption.
+
+```markdown
+## Photos
+
+![Thin apple slices arranged in overlapping rows.](images/01-apples.webp)
+```
+
+The build copies only the cover and gallery images. Match filenames exactly, including capitalisation.
+
+### 4. Add Spanish (optional)
+
+Save a translated copy as `apple-tart/recipe.es.md`. Keep the same folder, image paths and YAML keys (`categories`, `cover`, `facts`). Translate the category names, fact labels and values, recipe text and captions. Update any links to translated section headings.
+
+| English heading | Spanish heading |
+| --- | --- |
+| `## Ingredients` | `## Ingredientes` |
+| `## Method` | `## Preparación` |
+| `## Photos` | `## Fotos` |
+
+The flag switch appears automatically when both files exist. Compare [Ginger Beer](ginger-beer/recipe.md) with [Cerveza de jengibre](ginger-beer/recipe.es.md).
+
+### 5. Preview locally
+
+From the repository root, use [uv](https://docs.astral.sh/uv/) to run the [Python build](build.py) with its declared dependencies.
 
 ```sh
 uv run build.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
 
-Open [localhost:8000](http://localhost:8000/). Rerun `uv run build.py` after edits. The build reads the Markdown files, renders the HTML in `_templates/`, and copies `_assets/` and referenced photos to `_site/`.
+Open [the index](http://127.0.0.1:8000/) and [the new recipe](http://127.0.0.1:8000/apple-tart/). Check the ingredient boxes, photo captions and print preview. If you added Spanish, try the flag switch to [the translation](http://127.0.0.1:8000/es/apple-tart/).
+
+After edits, rerun `uv run build.py` in another terminal and refresh the browser. The build replaces `_site/` each time. Edit the source files in the recipe folder.
+
+### 6. Publish
+
+On GitHub, commit your files to `main` or merge your pull request. From a local checkout on `main`, stage the recipe and any optional files you created. Review the list before committing.
+
+```sh
+git add apple-tart/recipe.md
+# Uncomment the lines that apply to your recipe.
+# git add apple-tart/recipe.es.md
+# git add apple-tart/images/cover.webp apple-tart/images/01-apples.webp
+git diff --cached --stat
+git commit -m "Add apple tart"
+git push origin main
+```
+
+Follow [Publish recipes](https://github.com/tcapelle/recipes/actions/workflows/pages.yml), then open the [live cookbook](https://tcapelle.github.io/recipes/). With one recipe, the home page shows it in full. Adding the second creates an index while keeping the original URL. The Spanish index lists available translations.
+
+## Start from photos with Codex
+
+To repeat the Ginger Beer workflow, attach your photos or provide their local folder. Replace the bracketed details and paste this prompt into Codex.
+
+```text
+Create a recipe for [dish] in [folder-name]/ using the photos in [location]
+and these notes [ingredients, quantities, timing and variations].
+
+Follow README.md and use ginger-beer/ as the example. Read the photos in
+order. Mark inferred quantities and timings as estimates, and flag anything
+important that I need to confirm.
+
+Write recipe.md and recipe.es.md. Make metadata-free WebP copies of the
+step photos, with captions in each language. Keep the originals private.
+Generate a transparent 3:2 watercolour cover of the finished dish and its
+main ingredients, matching the style of ginger-beer/images/cover.webp.
+Save it as images/cover.webp inside the new recipe folder.
+
+Build locally and check both pages and the language switch. Share the
+preview links and list any assumptions you made.
+```
+
+---
 
 The site uses [Fraunces](https://github.com/undercasetype/Fraunces), [DM Sans](https://github.com/googlefonts/dm-fonts) and [flag-icons](https://github.com/lipis/flag-icons). Their licenses are included with the assets.
