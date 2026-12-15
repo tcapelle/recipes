@@ -16,6 +16,7 @@ Estos gofres salados son mi excusa para aprovechar los últimos trocitos de ques
 - **100 g** de queso rallado, del que tengas a mano
 - **200 g** de harina
 - **1 cucharadita** de bicarbonato de sodio
+- **1 pizca** de sal
 - **3** huevos
 - **250 ml** de leche
 - **20 g** de vinagre
@@ -26,7 +27,7 @@ Si tienes prisa, puedes [mezclarlo todo en la batidora](#notas-de-cocina).
 ## Preparación
 
 1. **Mezcla los líquidos.** Precalienta la gofrera. Si quieres unos gofres más esponjosos, separa las yemas y reserva las claras para el paso 3. Mezcla la leche con el vinagre y bate con el aceite de oliva y las yemas o los huevos enteros.
-2. **Prepara la masa.** Mezcla la harina y el bicarbonato en otro bol. Vierte los líquidos e incorpora el calabacín y el queso. Remueve lo justo para integrar los ingredientes.
+2. **Prepara la masa.** Mezcla la harina, el bicarbonato y la sal en otro bol. Vierte los líquidos e incorpora el calabacín y el queso. Remueve lo justo para integrar los ingredientes.
 3. **Monta las claras (opcional).** Yo suelo hacerlo así. Monta las claras reservadas a punto de nieve e incorpóralas a la masa con movimientos envolventes.
 4. **Dora los gofres.** Reparte la masa en la gofrera caliente y ciérrala. Cocina hasta que los gofres estén dorados y apenas salga vapor. Calcula unos 3–5 minutos por tanda, según la gofrera.
 
