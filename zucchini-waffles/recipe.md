@@ -22,6 +22,8 @@ These savoury waffles are my excuse to use up the last bits of cheese in the fri
 - **20 g** vinegar
 - **20 ml** olive oil
 
+**Taste the cheese first.** If it’s salty, use less than a pinch of salt or skip it altogether. If it’s mild, you may want a little more.
+
 For the quickest version, [mix everything in a blender](#kitchen-notes).
 
 ## Method

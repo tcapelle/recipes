@@ -22,6 +22,8 @@ Estos gofres salados son mi excusa para aprovechar los últimos trocitos de ques
 - **20 g** de vinagre
 - **20 ml** de aceite de oliva
 
+**Prueba el queso primero.** Si está salado, usa menos de una pizca de sal o prescinde de ella. Si el queso es suave, quizá necesites un poco más.
+
 Si tienes prisa, puedes [mezclarlo todo en la batidora](#notas-de-cocina).
 
 ## Preparación
