@@ -15,7 +15,7 @@ Use lowercase letters and digits, with single hyphens between words. The folder 
 ```text
 apple-tart/
 ├── recipe.md           # Required English recipe
-├── recipe.es.md        # Optional Spanish translation
+├── recipe.es.md        # Optional Chilean Spanish translation
 └── images/             # Optional, shared by both languages
     ├── cover.webp
     └── 01-apples.webp
@@ -85,17 +85,30 @@ For a cover, add `cover: images/cover.webp` alongside `categories:` in the YAML 
 
 The build copies only the cover and gallery images. Match filenames exactly, including capitalisation.
 
-### 4. Add Spanish (optional)
+### 4. Add Chilean Spanish (optional)
 
-Save a translated copy as `apple-tart/recipe.es.md`. Keep the same folder, image paths and YAML keys (`categories`, `cover`, `facts`). Translate the category names, fact labels and values, recipe text and captions. Update any links to translated section headings.
+Write all Spanish recipes in **Chilean Spanish (`es-CL`)**. Use the everyday words you’d hear in a Chilean kitchen, from the title and ingredient list to the steps, notes and photo captions. Keep the author’s voice, quantities and units.
 
-| English heading | Spanish heading |
+| English | Chilean Spanish |
+| --- | --- |
+| zucchini | zapallito italiano |
+| waffle / waffle iron | waffle / wafflera |
+| blender | juguera |
+| fridge | refrigerador or refri |
+| juice | jugo |
+| spring onion | cebollín |
+| cabbage | repollo |
+| chilli | ají |
+
+Save the translation as `apple-tart/recipe.es.md`. Keep the same folder, image paths and YAML keys (`categories`, `cover`, `facts`). Translate category names, fact labels and values. Update links to match translated section headings. Use these exact headings so the build can find each section.
+
+| English heading | Chilean Spanish heading |
 | --- | --- |
 | `## Ingredients` | `## Ingredientes` |
 | `## Method` | `## Preparación` |
 | `## Photos` | `## Fotos` |
 
-The flag switch appears automatically when both files exist. Compare [Ginger Beer](ginger-beer/recipe.md) with [Cerveza de jengibre](ginger-beer/recipe.es.md).
+When both files exist, the site automatically adds the 🇨🇱 **Español** switch and publishes the translation under `/recipes/es/`. Compare [Zucchini Waffles](zucchini-waffles/recipe.md) with [Waffles de zapallito italiano](zucchini-waffles/recipe.es.md).
 
 ### 5. Preview locally
 
@@ -140,8 +153,13 @@ Follow README.md and use ginger-beer/ as the example. Read the photos in
 order. Mark inferred quantities and timings as estimates, and flag anything
 important that I need to confirm.
 
-Write recipe.md and recipe.es.md. Make metadata-free WebP copies of the
-step photos, with captions in each language. Keep the originals private.
+Write recipe.md in English and recipe.es.md in Chilean Spanish (es-CL).
+Use the Chilean vocabulary in README.md throughout, including captions.
+For example, translate zucchini as “zapallito italiano”. Keep quantities
+and units the same in both languages.
+
+Make metadata-free WebP copies of the step photos, with captions in each
+language. Keep the originals private.
 Generate a transparent 3:2 watercolour cover of the finished dish and its
 main ingredients, matching the style of ginger-beer/images/cover.webp.
 Save it as images/cover.webp inside the new recipe folder.

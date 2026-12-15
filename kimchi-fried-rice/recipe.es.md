@@ -1,51 +1,51 @@
 ---
-categories: [Platos principales, Cocina coreana]
+categories: [Platos de fondo, Cocina coreana]
 cover: images/cover.webp
 facts:
   Preparación: 2 min
   Cocción: 4 min
-  Raciones: 1
+  Porciones: 1
 ---
 
 # Arroz frito con kimchi
 
-Haz un hueco en el arroz para saltear el kimchi y aprovecha ese mismo espacio para cuajar el huevo.
+Haz un espacio al medio del arroz para saltear el kimchi y después revuelve el huevo ahí mismo.
 
 ## Ingredientes
 
 - **250 g** de arroz blanco cocido
-- **100 g** de kimchi de col con un poco de su jugo
-- **2** cebolletas, solo la parte verde
+- **100 g** de kimchi de repollo con un poco de su jugo
+- **2** cebollines, solo la parte verde
 - **1 cucharada** de aceite para saltear
-- **1 cucharadita colmada** de gochujang (pasta coreana de chile)
+- **1 cucharadita colmada** de gochujang (pasta coreana de ají)
 - **1 pizca** de glutamato monosódico (MSG)
 - **1 cucharadita** de salsa de pescado
 - **1** huevo
 
-Las cantidades son aproximadas y corresponden a una ración generosa como la del vídeo. El arroz ya debe estar cocido.
+Las cantidades son aproximadas y alcanzan para una porción generosa como la del video. El arroz ya tiene que estar cocido.
 
 ## Preparación
 
-1. **Corta las cebolletas.** Calienta 2 cucharaditas de aceite en una sartén amplia a fuego medio-alto. Mientras se calienta, corta la parte verde de las cebolletas en aros finos y resérvalos para el final.
-2. **Saltea primero el arroz.** Echa el arroz en la sartén caliente. Separa los granos con una espátula y extiéndelos en una capa fina. Saltea unos 30 segundos.
-3. **Haz sitio para el kimchi.** Aparta el arroz hacia los bordes. Pon el kimchi con un poco de su jugo en el centro. Deja que chisporrotee unos 15 segundos y mézclalo con el arroz.
-4. **Sazona el arroz.** Añade el gochujang, una pizca de glutamato y después la salsa de pescado. Aplasta la pasta contra el fondo con la espátula. Remueve y raspa el fondo durante un minuto, hasta que el arroz tenga un color anaranjado uniforme y esté bien caliente.
-5. **Cuaja el huevo en el centro.** Vuelve a abrir un hueco y añade la cucharadita de aceite restante. Casca el huevo en el centro. Cuando la clara empiece a cuajar, rompe la yema y remueve mientras incorporas el arroz poco a poco. Sigue hasta que el huevo quede cuajado en trocitos.
-6. **Termina con la cebolleta.** Añade los aros y saltea unos 30 segundos. Sirve enseguida, mientras la cebolleta siga de un verde vivo.
+1. **Pica los cebollines.** Calienta 2 cucharaditas de aceite en un sartén grande a fuego medio-alto. Mientras se calienta, corta la parte verde de los cebollines en rodajas finas y guárdalas para el final.
+2. **Saltea el arroz.** Echa el arroz al sartén caliente. Separa los granos con una espátula y distribúyelos en una capa delgada. Saltea por unos 30 segundos.
+3. **Haz espacio para el kimchi.** Empuja el arroz hacia los bordes del sartén. Pon el kimchi con un poco de su jugo al medio. Deja que chisporrotee unos 15 segundos y mézclalo con el arroz.
+4. **Aliña el arroz.** Agrega el gochujang, una pizca de glutamato y después la salsa de pescado. Aplasta la pasta contra el fondo del sartén con la espátula. Revuelve y raspa el fondo por un minuto, hasta que el arroz quede de un color anaranjado parejo y esté bien caliente.
+5. **Revuelve el huevo al medio.** Vuelve a hacer espacio y agrega la cucharadita de aceite que queda. Quiebra el huevo al medio del sartén. Cuando la clara empiece a cuajar, rompe la yema y revuelve mientras incorporas el arroz de a poco. Sigue hasta que el huevo esté cocido y quede en trocitos.
+6. **Agrega el cebollín.** Echa las rodajas de cebollín y saltea unos 30 segundos. Sirve al tiro, mientras el cebollín todavía esté bien verde.
 
 ## Notas de cocina
 
-**Prueba el kimchi.** Si está muy salado, empieza con media cucharadita de salsa de pescado. Siempre puedes añadir unas gotas más al final.
+**Prueba el kimchi.** Si está muy salado, parte con media cucharadita de salsa de pescado. Si hace falta, agrega unas gotas más al final.
 
-**Deja algunos trozos grandes.** Conserva unos cuantos pliegues de col enteros para que se note el contraste entre el kimchi jugoso y los granos de arroz.
+**Deja algunos trozos grandes.** Con unos pedazos de repollo sin picar se siente mejor el contraste entre el kimchi jugoso y los granos de arroz.
 
 ## Fotos
 
-![La parte verde de la cebolleta cortada en aros finos.](images/01-spring-onions.webp)
-![El arroz blanco cocido entra en la sartén caliente.](images/02-rice.webp)
-![El kimchi se saltea en el hueco del centro.](images/03-kimchi.webp)
+![La parte verde del cebollín cortada en rodajas finas.](images/01-spring-onions.webp)
+![El arroz blanco cocido va directo al sartén caliente.](images/02-rice.webp)
+![El kimchi se saltea al medio del arroz.](images/03-kimchi.webp)
 ![Una cucharadita colmada de gochujang para el arroz.](images/04-gochujang.webp)
-![Un segundo hueco en el arroz con un poco de aceite para el huevo.](images/05-well.webp)
-![El huevo recién cascado en el centro de la sartén.](images/06-egg.webp)
-![La cebolleta se añade en los últimos 30 segundos.](images/07-greens.webp)
-![El arroz frito con kimchi y trocitos de huevo revuelto.](images/08-serve.webp)
+![Un poco de aceite al medio del arroz aliñado para cocinar el huevo.](images/05-well.webp)
+![El huevo recién quebrado al medio del sartén.](images/06-egg.webp)
+![El cebollín se agrega en los últimos 30 segundos.](images/07-greens.webp)
+![Arroz frito con kimchi y trocitos de huevo revuelto.](images/08-serve.webp)

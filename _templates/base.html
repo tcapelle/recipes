@@ -2,9 +2,10 @@
 {% set site = "https://tcapelle.github.io/" %}
 {% set repo = "https://github.com/tcapelle/recipes" %}
 {% set canonical = recipe.slug ~ "/" if recipe is defined else "" %}
+{% set locales = {"en": "en", "es": "es-CL"} %}
 {% set alternate = "es" if lang == "en" else "en" %}
 <!doctype html>
-<html lang="{{ lang }}">
+<html lang="{{ locales[lang] }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +14,7 @@
   <link rel="canonical" href="{{ site }}recipes/{{ prefix }}{{ canonical }}">
   {% if bilingual %}
   <link rel="alternate" hreflang="en" href="{{ site }}recipes/{{ canonical }}">
-  <link rel="alternate" hreflang="es" href="{{ site }}recipes/es/{{ canonical }}">
+  <link rel="alternate" hreflang="{{ locales.es }}" href="{{ site }}recipes/es/{{ canonical }}">
   {% endif %}
   {% if recipe is defined and recipe.cover %}
   <meta property="og:image" content="{{ site }}recipes/{{ recipe.slug }}/{{ recipe.cover }}">
@@ -35,8 +36,8 @@
       </nav>
       {% if bilingual %}
       <a class="language" href="{{ root }}{{ 'es/' if alternate == 'es' else '' }}{{ page }}"
-         lang="{{ alternate }}" hreflang="{{ alternate }}" aria-label="{{ 'Español' if alternate == 'es' else 'English' }}">
-        <img src="{{ root }}assets/flags/{{ 'es' if alternate == 'es' else 'gb' }}.svg" width="20" height="15" alt="">
+         lang="{{ locales[alternate] }}" hreflang="{{ locales[alternate] }}" aria-label="{{ 'Español de Chile' if alternate == 'es' else 'English' }}">
+        <img src="{{ root }}assets/flags/{{ 'cl' if alternate == 'es' else 'gb' }}.svg" width="20" height="15" alt="">
         {{ 'Español' if alternate == 'es' else 'English' }}
       </a>
       {% endif %}
