@@ -3,46 +3,53 @@ categories: [Platos de fondo, Cocina italiana]
 cover: images/cover.webp
 facts:
   Preparación: 10 min
-  Cocción: 25 min
+  Cocción: 35 min
   Porciones: 4
 ---
 
 # Risotto en cuatro versiones
 
-Siempre tengo caldo en el congelador. Cuando hago risotto de espinaca, lo dejo ahí y uso la espinaca recién licuada como caldo.
+Siempre tengo caldo en el congelador. Para el risotto verde uso la espinaca recién licuada como caldo.
 
 ## Ingredientes
 
 - **320 g** de arroz Carnaroli
-- **2** chalotas picadas finitas
-- **20 g** de mantequilla y un poco más para saltear
+- **1 cucharada** de aceite de oliva
 - **100 ml** de vino blanco seco
-- **1,2 litros** de caldo caliente (excepto para el risotto de espinaca)
-- **40 g** de mantequilla fría o [mantequilla ácida](#notas-de-cocina) para terminar
+- **1,2 litros** de caldo caliente (salvo para el de espinaca)
+- Mantequilla para saltear
 - Sal a gusto
+
+### Mantequilla ácida
+
+- **1** chalota chica o **¼** de cebolla
+- **25 ml** de vino blanco seco
+- **15 ml** de vinagre de vino blanco
+- **40 g** de mantequilla fría en cubitos
 
 ### Elige una opción
 
 - **300 g** de espinaca fresca
-- **1** radicchio chico y, si te gustan, un puñado de pasas
-- **200 g** de trompetas de la muerte frescas
+- **1** radicchio, pasas opcionales
+- **200 g** de trompetas de la muerte
 - **1 atado** de espárragos
 
-Las cantidades y los tiempos son aproximados.
+Cantidades y tiempos aproximados.
 
 ## Preparación
 
-1. **Elige tu risotto.** Revisa las [cuatro versiones](#cuatro-versiones) para saber cuándo agregar cada ingrediente. Si elegiste espinaca, licúa las hojas ahora. Para las otras tres versiones, mantén el caldo caliente en una olla chica.
-2. **Sofríe las chalotas.** Para el risotto prefiero las chalotas a la cebolla. Derrite 20 g de mantequilla en un sartén grande y cocina las chalotas a fuego bajo por 3–4 minutos, hasta que estén blanditas, sin que se doren.
-3. **Tuesta el arroz.** Agrega el arroz y revuelve un par de minutos, hasta que los bordes de los granos se vean transparentes. Echa el vino blanco y revuelve hasta que casi no quede líquido.
-4. **Agrega el líquido de a poco.** Parte con un cucharón de caldo o de espinaca licuada. Deja que hierva suave y revuelve seguido. Cuando pases la cuchara por el fondo y el surco se cierre lento, agrega otro cucharón. A los 15 minutos empieza a probar el arroz. Tiene que quedar cocido, con el centro todavía un poco firme.
-5. **Termina fuera del fuego.** Agrega la mantequilla fría y revuelve con ganas. Al inclinar el sartén, el arroz debería moverse como una ola. Si quedó muy espeso, suéltalo con un chorrito del líquido de cocción. Prueba cómo está de sal y sirve al tiro.
+1. **Elige tu risotto.** Revisa las [cuatro versiones](#cuatro-versiones) antes de partir. Si elegiste espinaca, licúa las hojas ahora. Para las demás versiones, mantén el caldo caliente.
+2. **Prepara la mantequilla ácida aparte.** Corta la chalota en pluma y sofríela en una olla chica con un poco de aceite hasta que esté blandita. También sirve la cebolla, pero prefiero la chalota. Agrega 25 ml de vino y el vinagre. Raspa el fondo y deja hervir suave unos minutos.
+3. **Cuela y reduce.** Cuela la mezcla y devuelve el líquido a la olla. Deja que se reduzca hasta que quede como un almíbar espeso. Retira del fuego y bate mientras agregas la mantequilla de a un cubito. Reserva.
+4. **Tuesta el arroz en un sartén limpio.** Calienta el resto del aceite. Agrega el arroz y revuelve un par de minutos, hasta que huela a tostado. Echa los 100 ml de vino y deja que se evapore casi por completo.
+5. **Agrega el líquido de a poco.** Parte con un cucharón de caldo caliente o espinaca licuada. Deja hervir suave y revuelve seguido. Cuando el arroz haya absorbido casi todo el líquido, agrega otro cucharón. A los 15 minutos empieza a probarlo. Tiene que quedar un poco firme al centro y con suficiente líquido para que el almidón envuelva cada grano.
+6. **Termina fuera del fuego.** Incorpora una cucharada generosa de mantequilla ácida. Al inclinar el sartén, el arroz debería moverse como una ola. Prueba cómo está de sal y sirve al tiro.
 
 ## Notas de cocina
 
 **Arroz.** Mi favorito es el Carnaroli. También sirven el Arborio, el Bomba o el arroz de grano corto para sushi, siempre que sean de buena calidad.
 
-**Mantequilla ácida.** Mira [cómo la preparan en Fallow](https://www.youtube.com/shorts/UJIVZkTW9yA). Úsala al final en vez de la mantequilla fría. La acidez le viene bien a cualquier risotto, sobre todo al de radicchio.
+**Mantequilla ácida.** Mira [cómo la preparan en Fallow](https://www.youtube.com/shorts/UJIVZkTW9yA). La acidez le viene bien a cualquier risotto, sobre todo al de radicchio.
 
 **El queso es opcional.** Nunca le pongo queso al risotto. Lo dejo en la mesa para que se sirva el que quiera.
 
@@ -50,7 +57,7 @@ Las cantidades y los tiempos son aproximados.
 
 **Espinaca.** Pasa las hojas por la juguera con el agua justa para que giren las cuchillas. Usa la espinaca licuada como caldo. Si te falta líquido, agrega agua caliente.
 
-**Radicchio.** Corta las hojas moradas y amargas en tiritas y saltéalas en mantequilla, sin sal. Agrégalas al arroz en los últimos minutos, junto con las pasas si te gusta el toque dulce.
+**Radicchio.** Corta las hojas moradas y amargas en tiritas y saltéalas en mantequilla, sin sal. Agrégalas al arroz en los últimos minutos con un puñado de pasas si te gusta el toque dulce.
 
 **Trompetas de la muerte.** En temporada de *trompettes de la mort*, lo hago bien simple. Limpia los hongos y saltéalos en mantequilla hasta que se evapore el jugo. Agrégalos antes del último cucharón de caldo.
 
