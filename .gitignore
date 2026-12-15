@@ -6,3 +6,4 @@ __pycache__/
 # Keep phone originals local.
 **/PXL_*.jpg
 **/PXL_*.mp4
+**/IMG_*.jpg
