@@ -36,9 +36,9 @@
       </nav>
       {% if bilingual %}
       <a class="language" href="{{ root }}{{ 'es/' if alternate == 'es' else '' }}{{ page }}"
-         lang="{{ locales[alternate] }}" hreflang="{{ locales[alternate] }}" aria-label="{{ 'Español de Chile' if alternate == 'es' else 'English' }}">
+         lang="{{ locales[alternate] }}" hreflang="{{ locales[alternate] }}">
         <img src="{{ root }}assets/flags/{{ 'cl' if alternate == 'es' else 'gb' }}.svg" width="20" height="15" alt="">
-        {{ 'Español' if alternate == 'es' else 'English' }}
+        {{ 'Chileno' if alternate == 'es' else 'English' }}
       </a>
       {% endif %}
     </div>

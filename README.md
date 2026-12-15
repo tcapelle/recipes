@@ -108,7 +108,7 @@ Save the translation as `apple-tart/recipe.es.md`. Keep the same folder, image p
 | `## Method` | `## Preparación` |
 | `## Photos` | `## Fotos` |
 
-When both files exist, the site automatically adds the 🇨🇱 **Español** switch and publishes the translation under `/recipes/es/`. Compare [Zucchini Waffles](zucchini-waffles/recipe.md) with [Waffles de zapallito italiano](zucchini-waffles/recipe.es.md).
+When both files exist, the site automatically adds the 🇨🇱 **Chileno** switch and publishes the translation under `/recipes/es/`. Compare [Zucchini Waffles](zucchini-waffles/recipe.md) with [Waffles de zapallito italiano](zucchini-waffles/recipe.es.md).
 
 ### 5. Preview locally
 
