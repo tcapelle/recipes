@@ -39,7 +39,7 @@ Quantities and times are approximate.
 ## Method
 
 1. **Choose your risotto.** Check the [four variations](#four-variations) for timing. For spinach, blend the leaves now. Otherwise, heat the stock and keep it hot.
-2. **Make the acidic butter separately.** Slice the shallot and soften it in a little oil in a small saucepan. Onion works too, but I prefer shallots. Deglaze with 25 ml of wine and the vinegar, scraping the bottom. Simmer gently for a few minutes.
+2. **Make the [acidic butter](https://www.youtube.com/shorts/UJIVZkTW9yA) separately.** Slice the shallot and soften it in a little oil in a small saucepan. Onion works too, but I prefer shallots. Deglaze with 25 ml of wine and the vinegar, scraping the bottom. Simmer gently for a few minutes.
 3. **Strain and reduce.** Strain out the shallot. Return the liquid to the saucepan and reduce it to a thick syrup. Off the heat, whisk in the butter a cube at a time. Set aside.
 4. **Toast the rice in a clean pan.** Heat the remaining oil in a wide pan. Stir in the rice and toast for a couple of minutes until it smells nutty. Pour in the 100 ml of wine and let it nearly evaporate.
 5. **Add the liquid gradually.** Stir in a ladleful of hot stock or blended spinach. Simmer gently, stirring often. Add the next ladleful when the last is nearly absorbed. Start tasting after 15 minutes. Stop while the grains still have a little bite and there's enough starchy liquid to coat them.

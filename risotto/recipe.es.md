@@ -39,7 +39,7 @@ Cantidades y tiempos aproximados.
 ## Preparación
 
 1. **Elige tu risotto.** Revisa las [cuatro versiones](#cuatro-versiones) antes de partir. Si elegiste espinaca, licúa las hojas ahora. Para las demás versiones, mantén el caldo caliente.
-2. **Prepara la mantequilla ácida aparte.** Corta la chalota en pluma y sofríela en una olla chica con un poco de aceite hasta que esté blandita. También sirve la cebolla, pero prefiero la chalota. Agrega 25 ml de vino y el vinagre. Raspa el fondo y deja hervir suave unos minutos.
+2. **Prepara la [mantequilla ácida](https://www.youtube.com/shorts/UJIVZkTW9yA) aparte.** Corta la chalota en pluma y sofríela en una olla chica con un poco de aceite hasta que esté blandita. También sirve la cebolla, pero prefiero la chalota. Agrega 25 ml de vino y el vinagre. Raspa el fondo y deja hervir suave unos minutos.
 3. **Cuela y reduce.** Cuela la mezcla y devuelve el líquido a la olla. Deja que se reduzca hasta que quede como un almíbar espeso. Retira del fuego y bate mientras agregas la mantequilla de a un cubito. Reserva.
 4. **Tuesta el arroz en un sartén limpio.** Calienta el resto del aceite. Agrega el arroz y revuelve un par de minutos, hasta que huela a tostado. Echa los 100 ml de vino y deja que se evapore casi por completo.
 5. **Agrega el líquido de a poco.** Parte con un cucharón de caldo caliente o espinaca licuada. Deja hervir suave y revuelve seguido. Cuando el arroz haya absorbido casi todo el líquido, agrega otro cucharón. A los 15 minutos empieza a probarlo. Tiene que quedar un poco firme al centro y con suficiente líquido para que el almidón envuelva cada grano.
